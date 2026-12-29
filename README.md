@@ -56,6 +56,4 @@ CodeAlpha Internship Project – Task 1
 
 This project was created for educational and learning purposes.
 
-## 🌐 Website Preview
 
-![TranslateX Screenshot](images/Ss.png)
