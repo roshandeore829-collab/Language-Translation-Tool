@@ -55,3 +55,7 @@ CodeAlpha Internship Project – Task 1
 📄 License
 
 This project was created for educational and learning purposes.
+
+## 🌐 Website Preview
+
+![TranslateX Website Screenshot](Ss.png)
