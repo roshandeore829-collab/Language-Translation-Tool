@@ -58,4 +58,4 @@ This project was created for educational and learning purposes.
 
 ## 🌐 Website Preview
 
-![TranslateX Website Screenshot](Ss.png)
+![TranslateX Screenshot](images/Ss.png)
